@@ -4,6 +4,8 @@ Small reproduction for [time-rs/time#783](https://github.com/time-rs/time/issues
 
 ## Verified with Rust 1.96.0
 
+Start with `cd time-783`.
+
 ```
 $ cargo +stable --version
 cargo 1.96.0 (30a34c682 2026-05-25)
